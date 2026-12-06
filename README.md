@@ -1,4 +1,4 @@
-# EXP-1-CHARACTERISTICS-OF-ZENER-DIDE
+# EXP-1-CHARACTERISTICS-OF-ZENER-DIODE
 Experiment No.: 1
 Aim
 To plot the V-I characteristics of Zener Diode.
